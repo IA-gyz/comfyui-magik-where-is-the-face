@@ -5,7 +5,7 @@ original-image quadrant intersected by a face box. No sampling or VAE is used.
 
 ## Install
 
-Extract the `magik_where_is_the_face` folder into `ComfyUI/custom_nodes/` and
+Extract the `comfyui-magik-where-is-the-face` folder into `ComfyUI/custom_nodes/` and
 restart ComfyUI. Requires ComfyUI, Impact Pack, and Impact Subpack for the
 Ultralytics Detector Provider. NumPy and Pillow are already used by ComfyUI.
 Place both YOLO models in `ComfyUI/models/ultralytics/bbox/`.
@@ -73,3 +73,6 @@ configuration.
 Validation: synthetic detector tests cover coordinate translation, quadrant
 boundaries, clipping, multiple bodies, no detections, crop_factor=1.0 and batches.
 Actual YOLO model inference must be verified in your ComfyUI installation.
+The synthetic tests ship in `tests/test_magik_where_is_the_face.py` and run with
+the Python standard library alone (`python -m unittest discover -s tests` from
+this folder); they need no ComfyUI install or YOLO models.
